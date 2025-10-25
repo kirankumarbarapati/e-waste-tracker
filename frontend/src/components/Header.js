@@ -4,8 +4,9 @@ import { NavLink } from 'react-router-dom';
 const Header = ({ currentUser, onLoginClick, onRegisterClick, onLogout }) => {
   return (
     <header className="header">
-      <div className="header-container">
+      <div className="header-container"> 
         <div className="logo">
+        <img class='logo-img1' src='https://res.cloudinary.com/debtibyco/image/upload/v1761387070/E-waste_logo1_fhscjs.png'/>
           <NavLink to="/" className="logo-link">
             <h1>e-Track</h1>
             <span className="tagline">E-Waste Solutions</span>
